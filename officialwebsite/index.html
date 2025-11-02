@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Official Anti-Fraud Prevention Department</title>
+  <link rel="icon" href="poslednapozadina.png">
+
+  <style>
+    :root{
+      --flag-blue: #041664;
+      --flag-red:  #6d000d;
+      --flag-white: #ffffff;
+      --radius: 14px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #ffffff;
+      margin: 0;
+      min-height: 100vh;
+    }
+
+    /* LOGIN PAGE */
+    .login-body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: url('orelsekrie.jpg') no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 32px;
+    }
+
+    .login-wrap {
+      width: 100%;
+      max-width: 420px;
+    }
+
+    .login-box {
+      width: 100%;
+      padding: 24px;
+      border-radius: 14px;
+      text-align: center;
+      color: #fff;
+      text-shadow: 0 1px 2px rgba(0,0,0,0.7);
+    }
+
+    .login-box h1 {
+      font-size: 22px;
+      line-height: 1.1;
+      margin-bottom: 18px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: #ffffff;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 15px;
+      background: rgba(255,255,255,0.95);
+      color: #222;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    #loginBtn {
+      width: 100%;
+      padding: 14px;
+      margin-top: 10px;
+      border-radius: 10px;
+      border: none;
+      font-size: 15px;
+      font-weight: 700;
+      background: #10273a;
+      color: #fff;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(16,39,58,0.35);
+      transition: 0.2s;
+    }
+
+    #loginBtn:hover {
+      background: #183c58;
+    }
+
+    .forgot {
+      display: inline-block;
+      margin-top: 12px;
+      text-decoration: none;
+      color: rgba(255,255,255,0.9);
+      font-size: 13px;
+      opacity: 0.95;
+    }
+
+    .error {
+      color: #ffdddd;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+
+    /* HOME PAGE */
+   .index-body {
+  background-color: #001327 !important;
+  background-image: none !important;
+  color: white;
+}
+
+.home-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 30px;
+  margin-top: 40px;
+}
+
+.home-logo img {
+  width: 180px;
+  height: auto;
+  filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+}
+
+
+    .container {
+      width: calc(100% - 40px);
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .site-header {
+      background: linear-gradient(90deg, var(--flag-blue), var(--flag-red));
+      color: var(--flag-white);
+      padding: 16px 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .site-header h1 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .top-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .top-nav a:hover {
+      text-shadow: 0 0 8px #fff;
+    }
+
+    .main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      padding: 30px 0;
+      text-align: justify;
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media (max-width: 768px) {
+      .header-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .site-header h1 {
+        font-size: 16px;
+      }
+
+      .main-content {
+        padding: 20px 10px;
+        font-size: 15px;
+      }
+
+      .login-box h1 {
+        font-size: 20px;
+      }
+
+      .login-box input,
+      #loginBtn {
+        font-size: 15px;
+      }
+    }
+
+    @media (max-width: 400px) {
+      .login-box {
+        padding: 18px;
+      }
+
+      .login-box h1 {
+        font-size: 18px;
+      }
+
+      .login-box input {
+        padding: 12px;
+        font-size: 14px;
+      }
+
+      #loginBtn {
+        padding: 12px;
+        font-size: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- LOGIN PAGE -->
+  <div id="loginPage" class="login-body">
+    <main class="page">
+      <section class="login-wrap">
+        <div class="login-box" role="form" aria-labelledby="login-title">
+          <h1 id="login-title">OFFICIAL ANTI-FRAUD<br>PREVENTION<br>DEPARTMENT</h1>
+          <form id="loginForm" autocomplete="off">
+            <input id="username" name="username" type="text" placeholder="Username" required>
+            <input id="password" name="password" type="password" placeholder="Password" required>
+            <button type="submit" id="loginBtn">LOGIN</button>
+            <a class="forgot" href="#">Forgot password?</a>
+            <p id="error" class="error" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- HOME PAGE (hidden until login success) -->
+  <div id="homePage" class="index-body" style="display:none;">
+    <header class="site-header">
+      <div class="container header-inner">
+        <h1>Official Anti-Fraud Prevention Department</h1>
+        <nav class="top-nav">
+          <a href="home.html">Home</a>
+          <a href="reports.html">Reports</a>
+          <a href="contacts.html">Contact Us</a>
+          <a href="cashout.html">Cash-out</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content home-content">
+  <div class="home-logo">
+    <img src="poslednapozadina.png" alt="Department Logo">
+  </div>
+
+  <section>
+    <h3>
+      This is the official website through which we publicly identify and document cases of cash-out fraud linked to TRB and QFS products. Our investigation has uncovered numerous schemes that have defrauded citizens by exploiting these products’ cash-out mechanisms. We have identified a significant number of the individuals and networks who carried out these fraudulent operations.
+    </h3>
+  </section>
+
+  <section>
+    <h3>
+      We take this matter with the utmost seriousness. Where our inquiries determine that a person has been defrauded by these methods, we accept responsibility for coordinating the response and will actively pursue the perpetrators. Our team will assist victims in assembling evidence, lodging formal complaints and initiating legal proceedings to seek restitution. We are committed to using every lawful measure to recover funds for those who lost money as a result of these scams.
+    </h3>
+  </section>
+
+  <section>
+    <h3>
+      Perpetrators of these schemes will be prosecuted. At the request of an affected individual, we will help prepare and file civil actions and will pursue those claims through the appropriate courts — including escalation to the highest judicial authorities where necessary — to obtain redress for the victims.
+    </h3>
+  </section>
+
+  <section>
+    <h3>
+      If you have been defrauded through a cash-out related to TRB or QFS products, please contact our agents on Telegram immediately. Our team will guide you on exactly what evidence is required and how to submit it securely, including transaction records, screenshots, or any other supporting documentation. Our dedicated case team will review all submissions promptly and advise you on the next steps.
+    </h3>
+  </section>
+</main>
+
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const loginForm = document.getElementById("loginForm");
+      const passwordInput = document.getElementById("password");
+      const errorMsg = document.getElementById("error");
+      const loginPage = document.getElementById("loginPage");
+      const homePage = document.getElementById("homePage");
+
+      loginForm.addEventListener("submit", function (e) {
+        e.preventDefault();
+        const password = passwordInput.value.trim();
+
+        if (password === "j8PFBb1vm4D4") {
+          loginPage.style.display = "none";
+          homePage.style.display = "block";
+          window.scrollTo(0, 0);
+        } else {
+          errorMsg.textContent = "Invalid password. Please try again.";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>

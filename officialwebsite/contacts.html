@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contact Us - Official Anti-Fraud Prevention Department</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="poslednapozadina.png">
+
+</head>
+<header class="site-header">
+  <style>
+    :root {
+      --flag-blue: #041664;
+      --flag-red: #6d000d;
+      --flag-white: #ffffff;
+    }
+
+    .site-header {
+      background: linear-gradient(90deg, var(--flag-blue), var(--flag-red));
+      color: var(--flag-white);
+      padding: 16px 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .container.header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .site-header h1 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 700;
+      text-align: center;
+    }
+
+    .top-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .top-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .top-nav a:hover {
+      text-shadow: 0 0 8px #fff;
+    }
+
+    @media (max-width: 768px) {
+      .container.header-inner {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .site-header h1 {
+      font-size: 18px;
+      margin: 0;
+      font-weight: 700;
+      text-align: center;
+    }
+    }
+  </style>
+<body class="contact-body">
+  <div class="container header-inner">
+    <h1>Official Anti-Fraud Prevention Department</h1>
+    <nav class="top-nav">
+      <a href="home.html">Home</a>
+      <a href="reports.html">Reports</a>
+      <a href="contacts.html">Contact Us</a>
+      <a href="cashout.html">Cash-out</a>
+    </nav>
+  </div>
+</header>
+
+  <div class="contact-container">
+    <img src="poslednapozadina.png"  class="contact-logo">
+
+    <div class="contact-form">
+      <h2>Contact Us</h2>
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" rows="5" placeholder="Please write your message below. Make sure to include your contact information, such as your email address and your Telegram username, along with the message that you want us to receive." required></textarea>
+      <button onclick="sendMessage()">Send</button>
+      <div class="success-message" id="success">Your message has been sent successfully!</div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
